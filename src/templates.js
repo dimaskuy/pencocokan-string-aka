@@ -1,0 +1,37 @@
+export const TEMPLATES = [
+    "Lagi asik ngoding tiba-tiba layar laptop nge-freeze padahal belum sempat pencet save.",
+    "Hujan deras banget sore ini, jalanan menuju kampus langsung macet total di mana-mana.",
+    "Akhirnya kelar juga revisi bab empat setelah begadang tiga malam berturut-turut.",
+    "Kopi susu gula aren di kafe dekat perempatan ternyata enak banget buat teman nugas.",
+    "Heran deh sama error satu ini, dicari seharian ternyata cuma kurang tanda titik koma.",
+    "Kereta komuter pagi ini penuh sesak banget sampai susah gerak buat sekadar buka HP.",
+    "Baru sadar kalau jadwal presentasi kelompok dimajuin jadi besok pagi jam delapan.",
+    "Cuaca panas terik begini paling pas minum es teh manis jumbo di warteg langganan.",
+    "Laptop mulai bunyi kenceng kayak pesawat mau lepas landas pas buka banyak tab browser.",
+    "Seneng banget akhirnya paket komponen rakitan PC yang ditunggu-tunggu sampai juga.",
+    "Niatnya mau produktif ngerjain tugas dari pagi, eh malah ketiduran sampai siang bolong.",
+    "Server kampus down lagi pas banget detik-detik terakhir batas pengumpulan berkas.",
+    "Makan mie ayam pangsit panas-panas pas lagi gerimis sore emang kombinasi paling juara.",
+    "Berangkat pagi buta biar nggak kena macet tapi tetap aja kejebak lampu merah panjang.",
+    "Baca dokumentasi library baru rasanya kayak baca bahasa alien yang susah dipahami.",
+    "Alhamdulillah nilai kuis struktur data lumayan memuaskan meski kemarin sempat panik.",
+    "Sinyal internet di kosan lagi labil banget, mau ikut kelas online aja putus-nyambung.",
+    "Habis gajian langsung kalap jajan camilan manis buat stok begadang minggu depan.",
+    "Tips biar fokus belajar itu ternyata simpel, cukup jauhkan HP dari jangkauan tangan.",
+    "Angin malam ini dingin banget, untung tadi sempat bawa jaket tebal sebelum berangkat.",
+    "Aplikasi catatan di HP sangat membantu buat nyatet ide mendadak pas lagi di jalan.",
+    "Antrean ojek online di depan stasiun panjang banget gara-gara hujan belum reda juga.",
+    "Nggak kerasa udah mau akhir semester lagi, perasaan baru kemarin ospek mahasiswa baru.",
+    "Keyboard mekanikal baru suaranya renyah banget, bikin makin semangat ngetik laporan.",
+    "Lagi nyoba bangun pagi buat olahraga ringan sebelum mulai duduk depan layar seharian."
+];
+// export const TEMPLATES = [
+//     "Diskusi perkuliahan hari ini membahas efisiensi algoritma dan struktur data di kelas informatika.",
+//     "Banyak pengguna media sosial mulai membicarakan dampak perkembangan teknologi otomatisasi tahun ini.",
+//     "Sore ini cuaca di sekitar kampus cukup cerah setelah hujan deras sejak siang tadi.",
+//     "Analisis tren percakapan publik membantu memahami topik yang sedang ramai dibahas warganet.",
+//     "Mengerjakan tugas besar pemrograman bersama tim membutuhkan pembagian modul yang terstruktur.",
+//     "Peningkatan literasi digital sangat penting agar pengguna bijak menyaring informasi di linimasa.",
+//     "Kopi hitam tanpa gula menjadi teman wajib saat melakukan pengujian performa kode program.",
+//     "Transportasi publik di jam berangkat kerja terpantau padat merayap di beberapa titik utama."
+// ];
